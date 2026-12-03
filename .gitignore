@@ -1,0 +1,12 @@
+# Deny by default
+*
+
+# Explicitly reviewed academic files
+!.gitignore
+!AGENTS.md
+!IDENTITY.md
+!SOUL.md
+!USER.md
+!memory/
+memory/*
+!memory/2026-12-03-0544.md
