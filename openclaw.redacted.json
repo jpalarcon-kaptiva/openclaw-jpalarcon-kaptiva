@@ -1,0 +1,32 @@
+{
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "litellm/online/openrouter/openai/gpt-6-luna"
+      }
+    }
+  },
+  "gateway": {
+    "mode": "local",
+    "bind": "loopback",
+    "port": 18789
+  },
+  "tools": {
+    "allow": [
+      "read",
+      "write",
+      "edit",
+      "lab__crear_documento",
+      "lab__crear_evento"
+    ],
+    "deny": [
+      "exec",
+      "process",
+      "browser",
+      "apply_patch"
+    ],
+    "fs": {
+      "workspaceOnly": true
+    }
+  }
+}
